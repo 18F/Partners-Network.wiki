@@ -1,4 +1,5 @@
-# This page is a prototype for how we can share ideas and get help from each other either during office hours or in between 
+# This page is a prototype 
+We can share ideas and get help from each other by creating github issues that people can comment on. 
 
 ### A few types of issues you can create 
 Learn

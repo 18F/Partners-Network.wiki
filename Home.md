@@ -1,5 +1,5 @@
-# This page is a prototype 
-We can share ideas and get help from each other by creating github issues that people can comment on. 
+# Sharing with github 
+By creating _github issues_ that people can comment on we can share ideas and get help from each other. 
 
 ### A few types of issues you can create 
 **Learn**
@@ -16,4 +16,6 @@ Getting started with Issues
 - click on the _Issues_ link in the navigation
 - click the _New issue_ button to open a new issue 
 - give it a clear title
-- add some detail exp
+- add a few sentences
+- add a lable
+- assign yourself to it

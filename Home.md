@@ -2,11 +2,13 @@
 We can share ideas and get help from each other by creating github issues that people can comment on. 
 
 ### A few types of issues you can create 
-Learn
+**Learn**
  - use this for things you'd like to learn from the group, this could include specific practices, to see if anyone has solved a similar challenge to one your team faces, or even just to get a better sense of how a certain process works at a different agency.
-Teach 
+
+**Teach** 
 - use this for things you've learned that the group might benefit from as the are advancing in their modern work practices. 
-Need Help
+
+**Need Help**
 - use this for current project issues you are facing that you need help unblocking like a technological, management or bureaucratic hurdle
 
 Getting started with Issues

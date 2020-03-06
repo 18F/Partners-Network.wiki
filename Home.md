@@ -8,8 +8,8 @@ By creating _github issues_ that people can comment on we can share ideas and ge
 **Teach** 
 - use this for things you've learned that the group might benefit from as the are advancing in their modern work practices. 
 
-**Need Help**
-- use this for current project issues you are facing that you need help unblocking like a technological, management or bureaucratic hurdle
+**Help Wanted**
+- use this for current project issues you are facing that you need help unblocking like a technological, management or bureaucratic hurdle.
 
 ### Getting started with Issues
 
